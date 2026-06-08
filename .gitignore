@@ -6,3 +6,10 @@ log/
 __pycache__/
 .vscode/
 .idea/
+
+# root-level temporary/test/backup files
+/*.py
+/backup_lidar_mux/
+/backup_yellow_line/
+/backups/
+/stable_backup/
